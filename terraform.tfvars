@@ -19,5 +19,6 @@ ingress_rules = [
   }
 
 ]
+instance_name="workshop-jenkins-8296085495"
 fileName       = "jenkins_key"
 filePermission = "0600"
