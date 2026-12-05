@@ -38,3 +38,8 @@ variable "ingress_rules" {
 variable "fileName" { type = string }
 variable "filePermission" { type = string }
 
+variable "instance_name"{
+  description ="Name tag for the jenkins EC2 Instance."
+  type      =string
+  default = "workshop-jenkins"
+}
